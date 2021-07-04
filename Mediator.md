@@ -1,0 +1,1 @@
+1. Encapsulate object interaction with loose coupling.
